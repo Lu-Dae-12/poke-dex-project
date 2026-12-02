@@ -6,7 +6,6 @@ data = json.load(pokedex)
 
 for pokemon in data:
     print (pokemon ["name"])
-
 lang = input("What language would you like to use? ").lower()
 
 type=input("what pokemon type are you looking for? ")
@@ -17,6 +16,12 @@ for pokemon in data:
         found = True
     elif found == False:
         print (f"this {type} type doesn't exist")
+
+# x=
+# def found():
+#     for pokemon in data:
+#         for x in pokemon['name']:
+#             print['pokemon']
 
 # Create a function that will take the data from the JSON file and you will iterate through the list of pokemon and print each pokemons name.
 
