@@ -17,6 +17,13 @@ for pokemon in data:
     elif found == False:
         print (f"this {type} type doesn't exist")
 
+moves = open("./moves.json", encoding="utf8")
+data = json.load(moves)
+poopoo = input("What pokemon moves do you wanna see? ")
+for pokemon in data:
+    if 
+
+
 # x = 
 # def found():
 #     for pokemon in data:
