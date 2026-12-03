@@ -17,7 +17,7 @@ for pokemon in data:
     elif found == False:
         print (f"this {type} type doesn't exist")
 
-# x=
+# x = 
 # def found():
 #     for pokemon in data:
 #         for x in pokemon['name']:
