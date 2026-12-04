@@ -8,21 +8,35 @@ for pokemon in data:
     print (pokemon ["name"])
 lang = input("What language would you like to use? ").lower()
 
-type=input("what pokemon type are you looking for? ")
-found = False
-for pokemon in data:
-    if type.title() in pokemon["type"]:
-        print(pokemon["name"][lang])
-        found = True
-    elif found == False:
-        print (f"this {type} type doesn't exist")
+def type():
+    type=input("what pokemon type are you looking for? ")
+    found = False
+    for pokemon in data:
+        if type.title() in pokemon["type"]:
+            print(pokemon["name"][lang])
+            found = True
+        elif found == False:
+            print (f"this {type} type doesn't exist")
+    type()
+
+def yo():
+    yo=input("What pokemon are you looking for? ")
+    found=False
+    for pokemon in data:
+        if yo.lower() in pokemon["name"]["english"].lower():
+            print['pokemon']
 
 moves = open("./moves.json", encoding="utf8")
-data = json.load(moves)
-poopoo = input("What pokemon moves do you wanna see? ")
-for pokemon in data:
-    if 
-
+bleh = json.load(moves)
+def oooo():
+    poopoo = input("What pokemon moves do you wanna see? ")
+    for pokemon in bleh:
+        if poopoo.lower() in pokemon["name"]["english"].lower():
+            for moves in bleh:
+                if moves['type'] in pokemon["type"]:
+                    print(moves["ename"])
+            break
+oooo()
 
 # x = 
 # def found():
