@@ -17,14 +17,18 @@ def type():
             found = True
         elif found == False:
             print (f"this {type} type doesn't exist")
-    type()
+type()
 
 def yo():
     yo=input("What pokemon are you looking for? ")
     found=False
     for pokemon in data:
-        if yo.lower() in pokemon["name"]["english"].lower():
-            print['pokemon']
+        if yo in [pokemon_type.lower() for pokemon_type in pokemon["type"]]:
+            print(pokemon["name"]["english"])
+            found=True
+    if not found:
+        print(f"There is no such type you stinky")
+yo()
 
 moves = open("./moves.json", encoding="utf8")
 bleh = json.load(moves)
