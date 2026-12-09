@@ -20,10 +20,10 @@ def type():
 type()
 
 def yo():
-    yo=input("What pokemon are you looking for? ")
+    apple=input("What pokemon are you looking for? ")
     found=False
     for pokemon in data:
-        if yo in [pokemon_type.lower() for pokemon_type in pokemon["type"]]:
+        if apple in [pokemon_type.lower() for pokemon_type in pokemon["type"]]:
             print(pokemon["name"]["english"])
             found=True
     if not found:
@@ -42,11 +42,6 @@ def oooo():
             break
 oooo()
 
-# x = 
-# def found():
-#     for pokemon in data:
-#         for x in pokemon['name']:
-#             print['pokemon']
 
 # Create a function that will take the data from the JSON file and you will iterate through the list of pokemon and print each pokemons name.
 
