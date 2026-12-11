@@ -32,15 +32,17 @@ yo()
 
 moves = open("./moves.json", encoding="utf8")
 bleh = json.load(moves)
+types = None
 def oooo():
-    poopoo = input("What pokemon moves do you wanna see? ")
-    for pokemon in bleh:
-        if poopoo.lower() in pokemon["name"]["english"].lower():
-            for moves in bleh:
-                if moves['type'] in pokemon["type"]:
-                    print(moves["ename"])
-            break
-
+    poopoo = input("What pokemon do you wanna see the moves of? ")
+    for pokemon in data:
+        if poopoo.lower() == pokemon['name'][lang].lower():
+            types = pokemon['type']
+    for move in bleh:
+            for type in types:
+                if type in move['type']:
+                    print(move['ename'])
+oooo()
 
 
 # Create a function that will take the data from the JSON file and you will iterate through the list of pokemon and print each pokemons name.
